@@ -1,6 +1,6 @@
 "Out of the box", TVML does not come with any real behavior.  A user can change the highlighted item, press "select", press "play", and go to the previous document on the navigation stack, but without event handling, you can't even navigate from one page to another.
 
-Since we're not downloading any JavaScript from sources outside of the app, we've had to customize TVML a little bit to make this work.  So far, we've managed to just add custom attributes to existing elements.
+Since we're not downloading any JavaScript from sources outside of the app, we've had to customize TVML a little bit to make this work.  So far, we've mostly managed to just add custom attributes to existing elements.
 
 * If a selectable element has an "href" attribute that points to another TVML page, selecting that element will navigate to that page, putting the new page on the document stack.
 
