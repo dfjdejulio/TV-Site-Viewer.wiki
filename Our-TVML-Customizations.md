@@ -20,4 +20,6 @@ Since we're not downloading any JavaScript from sources outside of the app, we'v
 
 * The custom element "html" provides **extremely** lightweight support for rendering very simple HTML.  An "html" element with a "src" attribute will convert that HTML to a styled text string and then attempt to display that string.  There's no dynamic behavior, no support for linking, and no support for images.  But if you've got something like a simple privacy policy or "README" written in HTML, you can at least display it without converting it.
 
+Examples for most of these can be seen in the "tvml" folder of the project, which is included directly inside the application download.
+
 That's it for now.  What else do we need for this to be useful?
