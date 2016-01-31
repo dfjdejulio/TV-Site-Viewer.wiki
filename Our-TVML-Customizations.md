@@ -28,6 +28,8 @@ Since we're not downloading any JavaScript from sources outside of the app, we'v
 
 * The custom element "timestamp" will crudely display the time that the page is rendered.  You can provide a "format" attribute, set to a date format as per Unicode Technical Standard #35.
 
+* A navtype of "open" will ask the *system* to open the URL in the "href" attribute.  This is mostly interesting if you know the custom URL scheme for another app.  You can build a page that directs other apps to do things.
+
 Examples for most of these can be seen in [the "tvml" folder of the project](https://github.com/dfjdejulio/TVML-Viewer/tree/master/TVML%20Viewer/tvml), which is included directly inside the application download.
 
 That's it for now.  What else do we need for this to be useful?
