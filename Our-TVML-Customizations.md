@@ -2,6 +2,8 @@
 
 Since we're not downloading any JavaScript from sources outside of the app, we've had to customize TVML a little bit to make this work.  So far, we've mostly managed to just add custom attributes to existing elements.
 
+# Supported in 1.0
+
 * If a selectable element has an "href" attribute that points to another TVML page, selecting that element will navigate to that page, putting the new page on the document stack.
 
 * If a selectable element has a "navtype" attribute, then selecting it does something else.
@@ -19,6 +21,10 @@ Since we're not downloading any JavaScript from sources outside of the app, we'v
 * If the document's first child element (whichever template element you're using) has "delay" and "href" attributes, then after "delay" seconds, the content will be replaced by the page at "href", unless another page is shown before then.  This provides a way to automatically rotate the displayed content over time (which for example is useful for kiosks or e-signage applications, and can provide a way for interfaces to "time out" after a period of inactivity).
 
 * The custom element "html" provides **extremely** lightweight support for rendering very simple HTML.  An "html" element with a "src" attribute will convert the HTML at that URL to a styled text string and then attempt to display that string.  There's no dynamic behavior, no support for linking, and no support for images.  But if you've got something like a simple privacy policy or "README" written in HTML, you can at least display it without converting it.  If you want to include the HTML within the TVML document so there's no additional network request to fetch it, for now you can do that by using a "data:" URL.  (I'm still investigating some other mechanisms.)
+
+# Supported in 1.1
+
+* The custom element "timestamp" will crudely display the time that the page is rendered.  You can provide a "format" attribute, set to a date format as per Unicode Technical Standard #35.
 
 Examples for most of these can be seen in [the "tvml" folder of the project](https://github.com/dfjdejulio/TVML-Viewer/tree/master/TVML%20Viewer/tvml), which is included directly inside the application download.
 
